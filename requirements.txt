@@ -1,0 +1,25 @@
+# Core ML/CV
+ultralytics>=8.0.0            # YOLOv8 (auto instala torch, numpy, opencv)
+opencv-python>=4.8.0          # Video processing
+pillow>=10.0.0                # Image processing
+
+# Tracking
+filterpy>=1.4.5               # Kalman filter for tracking
+scipy>=1.11.0                 # Scientific computing
+lap>=0.4.0                    # Linear assignment problem (para ByteTrack)
+
+# API & Web
+fastapi>=0.104.0              # REST API
+uvicorn[standard]>=0.24.0     # ASGI server
+python-multipart>=0.0.6       # File upload support
+streamlit>=1.28.0             # Demo app
+pydantic>=2.0.0               # Data validation
+
+# Utilities
+python-dotenv>=1.0.0          # Environment variables
+tqdm>=4.66.0                  # Progress bars
+pandas>=2.0.0                 # Data manipulation
+
+# Testing (opcional - puedes instalar después)
+# pytest>=7.4.0
+# pytest-cov>=4.1.0

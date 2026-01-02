@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Data (videos pueden ser grandes)
+data/sample_videos/*
+data/uploads/*
+data/outputs/*
+*.mp4
+*.avi
+*.mov
+
+# Models (se descargan automáticamente)
+models/*.pt
+models/*.pth
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation
+README.md
+docs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
+*.log
+
+# Scripts de prueba
+test_*.py
+test_*.mp4
+output_*.mp4

@@ -1,0 +1,39 @@
+ 
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+env/
+.venv
+ENV/
+
+# Data (NO subir videos)
+data/sample_videos/*
+data/uploads/*
+data/outputs/*
+*.mp4
+*.avi
+*.mov
+test_video.mp4
+output_*.mp4
+
+# Models (se descargan automáticamente)
+models/*.pt
+models/*.pth
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary
+test_*.mp4
+test_output.jpg
+test_image.jpg*.pt 
